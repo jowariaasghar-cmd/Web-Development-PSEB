@@ -1,0 +1,57 @@
+cities = ["Lahore", "Karachi", "Multan", "Quetta", "Peshawar"]
+print("First city:", cities[0])
+print("Last city;" ,cities[-1])
+print("Middle 3 Cities:", cities[1:4])
+print("Reversed List:", cities[::(-1)])
+
+
+list = ["bread","milk","eggs"]
+list.insert(1,"Sugar")
+list.append("rice")
+list.remove("milk")
+list.pop(-1)
+print(list)
+
+
+# marks = [78, 92, 65, 88, 54]
+# total = 0
+# highest_marks = 0
+# lowestmarks = 0
+# for mark in marks:
+#     total += marks
+#     if mark > highest_marks:
+#         highest_marks = mark
+#     if mark < 
+
+
+nums = [3, 1, 3, 2, 1, 5]
+newlist = []
+for num in nums:
+    if num not in newlist:
+        newlist.append(num)
+print(newlist)
+
+
+r = [1, 2, 3, 4, 5]
+print(r[2:] + r[:2])
+
+
+numbers = range(1, 16)
+
+even_numbers = [num for num in numbers if num % 2 == 0]
+odd_numbers = [num for num in numbers if num % 2 != 0]
+
+print("Even numbers:", even_numbers)
+print("Odd numbers:", odd_numbers)
+
+
+a = [1, 2, 3]
+b = a
+c = a.copy()
+a.append(4)
+print(a)
+print(b)
+print(c)
+
+#b is changed because it's the same as a, c did'nt changes because it's a copy and copy creates a separate list
+

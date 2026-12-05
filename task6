@@ -1,0 +1,9 @@
+a = [1, 2, 3]
+b = a
+c = a.copy()
+a.append(4)
+print(a)
+print(b)
+print(c)
+
+#b is changed because it's the same as a, c did'nt changes because it's a copy and copy creates a separate list

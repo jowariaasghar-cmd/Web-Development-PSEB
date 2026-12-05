@@ -1,0 +1,5 @@
+cities = ["Lahore", "Karachi", "Multan", "Quetta", "Peshawar"]
+print("First city:", cities[0])
+print("Last city;" ,cities[-1])
+print("Middle 3 Cities:", cities[1:4])
+print("Reversed List:", cities[::(-1)])
